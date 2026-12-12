@@ -238,7 +238,37 @@ footer nav a:hover{color:#fff}
   .camps li{flex-direction:column;align-items:flex-start;gap:0}
   .lang button{padding:5px 8px}
 }
+
+/* camp */
+.camp{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.camp-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:start}
+.camp .facts{display:grid;gap:10px;margin:22px 0}.camp .facts div{display:flex;gap:12px;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:15px}
+.camp .facts b{min-width:64px;color:var(--navy)}
+.tt{list-style:none;border-left:2px solid var(--line);margin-left:6px}
+.tt li{position:relative;padding:0 0 16px 22px}.tt li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+.tt li.parent::before{background:var(--accent)}.tt time{display:block;font-size:12.5px;font-weight:800;color:var(--accent);letter-spacing:.04em}.tt b{display:block;font-size:16px}.tt span{font-size:14.5px;color:var(--sub)}
+.camp .small{font-size:13px;color:var(--mute);margin-top:8px}
+/* apply form */
+.apply-box{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:48px}
+.af label.t{display:block;font-size:14px;font-weight:700;margin:14px 0 6px}.af label.t i{color:var(--accent);font-style:normal}
+.af input[type=text],.af input[type=tel],.af select,.af textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:15px var(--sans);background:var(--bg)}
+.af textarea{min-height:90px;resize:vertical}.af .chips2{display:flex;flex-wrap:wrap;gap:8px}.af .chips2 label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:14px;background:var(--bg);cursor:pointer}
+.af .agree{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:12px;background:var(--bg)}.af .agree label{font-size:14.5px;font-weight:700;display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.af .agree details{margin-top:6px}.af .agree summary{font-size:13px;color:var(--sub);cursor:pointer}.af .agree p{font-size:13px;color:var(--sub);margin-top:6px;line-height:1.7;white-space:pre-line}
+.af button{margin-top:18px;width:100%}.af .msg{margin-top:12px;font-size:14.5px;font-weight:700}.af .hp{position:absolute;left:-9999px}
+/* popups */
+.pop{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:rgba(20,26,40,.55);padding:18px}
+.pop.show{display:flex;animation:pf .25s ease}@keyframes pf{from{opacity:0}to{opacity:1}}
+.pop .card{position:relative;width:min(420px,100%);background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.pop .hd2{background:var(--navy);color:#fff;padding:26px 24px 22px}.pop .hd2 small{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;font-size:12px;padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.pop .hd2 h3{font-size:23px;line-height:1.4;color:#fff}.pop .hd2 p{color:#cfd6e4;font-size:14px;margin-top:8px}
+.pop .bd{padding:20px 24px 8px}.pop .bd ul{list-style:none}.pop .bd li{font-size:14.5px;padding:7px 0;border-bottom:1px dashed var(--line)}.pop .bd li b{display:inline-block;min-width:54px;color:var(--accent)}
+.pop .ft{display:flex;flex-direction:column;gap:8px;padding:14px 24px 20px}.pop .ft .btn{width:100%}
+.pop .row{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}.pop .row button{background:none;border:0;color:var(--mute);cursor:pointer;font:13px var(--sans);padding:4px 0}
+.pop .x{position:absolute;right:12px;top:10px;background:rgba(255,255,255,.15);border:0;color:#fff;width:34px;height:34px;border-radius:50%;font-size:20px;cursor:pointer}
+@media(max-width:900px){.camp-grid,.apply-box{grid-template-columns:1fr;gap:28px}.apply-box{padding:28px 20px}}
 </style>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"EducationalOrganization","name":"희망랜드마크","alternateName":"Hope Landmark","url":"http://hopelandmark.kro.kr/","telephone":"+82-10-5444-0088","email":"diamond31@naver.com","founder":{"@type":"Person","name":"최지은","jobTitle":"진로·학습·입시 코치"},"areaServed":[{"@type":"City","name":"대전"},{"@type":"City","name":"세종"}],"knowsAbout":["학습코칭","진로코칭","입시컨설팅","수시","고교학점제","꿈찾기 포럼"],"sameAs":["https://blog.naver.com/diamond31"]},{"@context":"https://schema.org","@type":"Event","name":"희망랜드마크 학부모 소개세미나","startDate":"2026-12-17T20:00:00+09:00","endDate":"2026-12-17T21:00:00+09:00","eventStatus":"https://schema.org/EventScheduled","description":"방학 하루 캠프 소개 20분, 사단법인 희망커넥트 소개 10분, 학부모 질의응답 30분. 참여 방법은 신청자에게 개별 안내.","organizer":{"@type":"Organization","name":"희망랜드마크","url":"http://hopelandmark.kro.kr/"},"location":{"@type":"Place","name":"신청자 개별 안내","address":"대전·세종"}}]</script>
 </head>
 <body>
 
@@ -254,9 +284,10 @@ footer nav a:hover{color:#fff}
         <a href="#mission" data-i="m1">소개</a>
         <a href="#forum" data-i="m2">꿈찾기 포럼</a>
         <a href="#join" data-i="m3">참여 방법</a>
-        <a href="#column" data-i="m5">칼럼</a>
+        <a href="#camp">방학 캠프</a>
+        <a href="guide/">칼럼</a>
         <a href="#faq">FAQ</a>
-        <a class="cta" href="#contact" data-i="m6">문의하기</a>
+        <a class="cta" href="#apply">상담 신청</a>
       </nav>
       <div class="lang"><button data-lang="ko" class="on">KO</button><button data-lang="en">EN</button></div>
       <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false"><i></i></button>
@@ -345,6 +376,39 @@ footer nav a:hover{color:#fff}
   </div>
 </section>
 
+
+<section class="camp" id="camp">
+  <div class="in camp-grid">
+    <div class="rv">
+      <span class="eyebrow">Winter Camp</span>
+      <h2>겨울방학 하루 캠프<br>잔소리 탈출 작전</h2>
+      <p class="lede">지난 초등 리더캠프에서 아이들과 직접 해 본 활동을 하루 일정으로 다시 짰습니다. 아이가 먼저 계획하고, 먼저 말하고, 스스로 약속하는 하루입니다.</p>
+      <div class="facts">
+        <div><b>일정</b><span>1월·2월 방학 중 토요일 하루 (1회, 날짜는 확정되면 안내)</span></div>
+        <div><b>시간</b><span>어린이 오전 10시 ~ 오후 5시</span></div>
+        <div><b>학부모</b><span>오후 4시 30분 ~ 5시, 30분 동안 함께 참여</span></div>
+        <div><b>대상</b><span>초등학생 (회차별 학년은 모집 때 안내)</span></div>
+        <div><b>안내</b><span>장소와 참가비는 12/17 소개세미나와 신청하신 분께 안내</span></div>
+      </div>
+      <div class="btns"><a class="btn primary" href="#apply" data-pick="방학 하루 캠프">캠프 사전 알림 신청 <span class="arr">→</span></a><a class="btn line" href="#apply" data-pick="12/17 학부모 소개세미나">12/17 소개세미나 신청</a></div>
+    </div>
+    <div class="rv">
+      <ol class="tt">
+        <li><time>10:00</time><b>오프닝 · 가능성의 리더 약속</b><span>손 들기, 박수 신호, 핑계 금지어 3가지 약속과 스탬프판</span></li>
+        <li><time>미션 1</time><b>잔소리 탐정 + 두 개의 눈덩이</b><span>가장 많이 듣는 잔소리 투표, 잔소리가 왜 나오는지 알아보기, 미루는 눈덩이와 굴리는 눈덩이</span></li>
+        <li><time>미션 2</time><b>핑계 몬스터를 잡아라</b><span>"시간 없어, 어려워, 이따 할게"를 사실 돋보기로 보고 리더의 말로 바꾸는 팀 게임</span></li>
+        <li><time>미션 3</time><b>교과서 씹어먹기</b><span>지문 하나로 교과서 읽는 단계를 직접 해 보고, 배운 내용을 1분 선생님으로 설명하기</span></li>
+        <li><time>점심</time><b>함께 점심</b><span></span></li>
+        <li><time>미션 4</time><b>글씨 클리닉</b><span>자세, 크기, 한글 모양 규칙을 배우고 처음 쓴 글씨와 다시 쓴 글씨 비교하기</span></li>
+        <li><time>미션 5</time><b>조종석 플래너 + 먼저 말하기</b><span>하루 중 순수하게 혼자 공부하는 시간 찾기, 1주 체크표, 약속의 힘 역할극</span></li>
+        <li><time>미션 6</time><b>내 존재방식 선택 + 가능성 선언</b><span>지난 일 마음정리, 10년 뒤의 나 그려 보기, 잔소리 줄이기 약속서와 부모님께 쓰는 손편지</span></li>
+        <li class="parent"><time>16:30 ~ 17:00 · 부모님 함께</time><b>아이들이 오늘 한 일을 듣고 나누는 시간</b><span>약속서 발표, 편지 전달, 집에서 이어 갈 공통 언어 안내, 수료</span></li>
+      </ol>
+      <p class="small">세부 시간과 활동 순서는 회차와 인원에 따라 달라질 수 있습니다.</p>
+    </div>
+  </div>
+</section>
+
 <section id="join">
   <div class="in">
     <div class="join-box rv">
@@ -417,6 +481,52 @@ footer nav a:hover{color:#fff}
   </div>
 </section>
 
+
+<section id="apply">
+  <div class="in">
+    <div class="apply-box rv">
+      <div>
+        <span class="eyebrow">Apply</span>
+        <h2>상담·신청 문의</h2>
+        <p class="lede">대전·세종 학습코칭, 진로코칭, 입시컨설팅 상담과 12/17 학부모 소개세미나, 방학 하루 캠프 신청을 받습니다.</p>
+        <p style="margin-top:14px;font-size:15px;color:var(--sub)">남겨 주시면 1~2일 안에 연락드립니다. 대전·세종은 일정에 따라 대면으로, 그 밖의 지역은 온라인(줌)으로 상담합니다.</p>
+        <p style="margin-top:14px;font-size:15px"><b>전화</b> 010-5444-0088 · <b>이메일</b> diamond31@naver.com</p>
+        <p style="margin-top:10px;font-size:13px;color:var(--mute)">보호자께서 작성해 주세요. 만 14세 미만 아동 본인의 정보는 받지 않습니다. <a href="privacy/" style="text-decoration:underline">개인정보처리방침</a></p>
+      </div>
+      <form class="af" id="af" novalidate>
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="t" for="af-name">보호자 성함 <i>*</i></label><input id="af-name" type="text" name="name" required maxlength="30">
+        <label class="t" for="af-phone">연락처(휴대폰) <i>*</i></label><input id="af-phone" type="tel" name="phone" required placeholder="010-0000-0000" maxlength="20">
+        <label class="t">지역 <i>*</i></label>
+        <div class="chips2"><label><input type="radio" name="region" value="대전" required> 대전</label><label><input type="radio" name="region" value="세종"> 세종</label><label><input type="radio" name="region" value="기타 지역"> 기타 지역</label></div>
+        <label class="t" for="af-grade">자녀 학년 <i>*</i></label>
+        <select id="af-grade" name="grade" required><option value="">선택해 주세요</option><option>초등 1~2학년</option><option>초등 3~4학년</option><option>초등 5~6학년</option><option>중학생</option><option>고1</option><option>고2</option><option>고3·N수</option><option>기타</option></select>
+        <label class="t">관심 프로그램 <i>*</i> <span style="font-weight:400;color:var(--mute)">(여러 개 선택 가능)</span></label>
+        <div class="chips2" id="af-prog"><label><input type="checkbox" name="prog" value="학습코칭"> 학습코칭</label><label><input type="checkbox" name="prog" value="진로코칭"> 진로코칭</label><label><input type="checkbox" name="prog" value="입시컨설팅"> 입시컨설팅</label><label><input type="checkbox" name="prog" value="12/17 학부모 소개세미나"> 12/17 소개세미나</label><label><input type="checkbox" name="prog" value="방학 하루 캠프"> 방학 하루 캠프</label></div>
+        <label class="t">상담 희망 방식</label>
+        <div class="chips2"><label><input type="radio" name="mode" value="전화"> 전화</label><label><input type="radio" name="mode" value="대면(가까운 지역)"> 대면</label><label><input type="radio" name="mode" value="온라인(줌)"> 온라인(줌)</label><label><input type="radio" name="mode" value="상관없음"> 상관없음</label></div>
+        <label class="t" for="af-msg">궁금한 점이나 아이의 상황 (선택)</label><textarea id="af-msg" name="msg" maxlength="1500"></textarea>
+        <div class="agree"><label><input type="checkbox" id="ag1"> [필수] 개인정보 수집·이용에 동의합니다.</label><details><summary>내용 보기</summary><p>수집 항목: 보호자 성함, 연락처, 지역, 자녀 학년, 관심 프로그램(필수) / 상담 희망 방식, 문의 내용(선택)
+이용 목적: 상담·신청 문의 응대, 상담 일정과 행사 안내
+보유 기간: 상담 또는 행사 종료 후 1년, 동의 철회 시 바로 파기
+문의 내용은 Google 설문지(Google LLC, 미국)에 보관됩니다.
+동의를 거부할 수 있으나, 거부하시면 상담·신청 응대를 할 수 없습니다.</p></details></div>
+        <div class="agree"><label><input type="checkbox" id="ag2"> [선택] 개인정보 제3자 제공(사단법인 희망커넥트)에 동의합니다.</label><details><summary>내용 보기</summary><p>제공받는 자: 사단법인 희망커넥트(소개세미나·방학 캠프 협력 기관)
+제공 목적: 소개세미나·방학 캠프 참가 확인, 일정·장소 안내
+제공 항목: 보호자 성함, 연락처, 자녀 학년, 관심 프로그램
+보유 기간: 해당 행사 종료 후 6개월
+동의하지 않으셔도 상담은 받으실 수 있습니다.</p></details></div>
+        <div class="agree"><label><input type="checkbox" id="ag3"> [선택] 새 프로그램·행사 소식(마케팅 정보) 수신에 동의합니다.</label><details><summary>내용 보기</summary><p>이용 목적: 새 프로그램, 세미나, 캠프 소식을 문자·카카오톡으로 안내
+이용 항목: 보호자 성함, 연락처
+보유 기간: 동의 철회 시까지 (언제든 수신 거부 가능)
+동의하지 않으셔도 상담은 받으실 수 있습니다.</p></details></div>
+        <button class="btn primary" type="submit">상담·신청 보내기 <span class="arr">→</span></button>
+        <div class="msg" id="af-msgbox" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
 <section class="contact" id="contact">
   <div class="in">
     <div class="contact-box rv">
@@ -450,6 +560,8 @@ footer nav a:hover{color:#fff}
       <a href="#join" data-i="fm2">참여 방법</a>
       <a href="ceo/" data-i="fm3">대표 소개</a>
       <a href="https://blog.naver.com/diamond31" target="_blank" rel="noopener" data-i="fm4">블로그</a>
+      <a href="guide/">칼럼</a>
+      <a href="privacy/">개인정보처리방침</a>
     </nav>
     <div class="copy">© <span id="yr">2026</span> Hope Landmark. All rights reserved.</div>
   </div>
@@ -577,6 +689,112 @@ fetch('data/posts.json', {cache:'no-cache'}).then(r => r.json()).then(({posts}) 
 });
 
 document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+<div class="pop" id="pop1" role="dialog" aria-modal="true" aria-labelledby="pop1t">
+  <div class="card">
+    <button class="x" type="button" data-close aria-label="닫기">×</button>
+    <div class="hd2"><small id="pop1tag">EVENT 1 · 학부모 소개세미나</small><h3 id="pop1t">12월 17일(목) 저녁 8시<br>학부모 소개세미나</h3><p id="pop1sub">겨울방학 하루 캠프를 미리 듣고, 궁금한 점을 직접 물어보세요.</p></div>
+    <div class="bd" id="pop1bd"><ul>
+      <li><b>일시</b>2026년 12월 17일(목) 20:00~21:00</li>
+      <li><b>내용</b>캠프 소개 20분 · 희망커넥트 소개 10분 · 질의응답 30분</li>
+      <li><b>대상</b>방학 캠프와 꿈찾기에 관심 있는 학부모</li>
+      <li><b>참여</b>신청하신 분께 참여 방법을 개별 안내</li>
+    </ul></div>
+    <div class="ft"><a class="btn primary" href="#apply" data-pick="12/17 학부모 소개세미나" data-close id="pop1btn">세미나 신청하기 <span class="arr">→</span></a>
+      <div class="row"><button type="button" data-today="pop1">오늘 하루 보지 않기</button><button type="button" data-close>닫기</button></div></div>
+  </div>
+</div>
+<div class="pop" id="pop2" role="dialog" aria-modal="true" aria-labelledby="pop2t">
+  <div class="card">
+    <button class="x" type="button" data-close aria-label="닫기">×</button>
+    <div class="hd2"><small>EVENT 2 · 가시기 전에</small><h3 id="pop2t">겨울방학 하루 캠프<br>사전 알림 신청</h3><p>날짜와 장소가 정해지면 신청하신 분께 가장 먼저 알려 드립니다.</p></div>
+    <div class="bd"><ul>
+      <li><b>일정</b>1월·2월 방학 중 토요일 하루</li>
+      <li><b>시간</b>어린이 오전 10시 ~ 오후 5시</li>
+      <li><b>부모님</b>오후 4시 30분부터 30분 함께 참여</li>
+      <li><b>내용</b>잔소리 탈출 · 핑계 몬스터 · 교과서 씹어먹기 · 플래너 · 가능성 선언</li>
+    </ul></div>
+    <div class="ft"><a class="btn gold" href="#apply" data-pick="방학 하루 캠프" data-close>캠프 사전 알림 받기 <span class="arr">→</span></a>
+      <a class="btn line" href="#camp" data-close>캠프 하루 일정 보기</a>
+      <div class="row"><button type="button" data-today="pop2">오늘 하루 보지 않기</button><button type="button" data-close>닫기</button></div></div>
+  </div>
+</div>
+<script>
+(function(){
+  var FORM='https://docs.google.com/forms/d/e/1FAIpQLSfpHKZFzqhKpZJODe0nkLsjLsJubBlFDU2UkrzfUTrvLtxeuw/formResponse';
+  var E={name:'entry.779615597',phone:'entry.1219885847',region:'entry.600383101',grade:'entry.1991807579',mode:'entry.946138230',prog:'entry.1074124323',msg:'entry.64573742',ag1:'entry.1528156648',ag2:'entry.729126318',ag3:'entry.1849625795'};
+  var today=new Date().toISOString().slice(0,10);
+  function hidden(id){try{return localStorage.getItem('hl-hide-'+id)===today}catch(e){return false}}
+  function open(id){var p=document.getElementById(id);if(p){p.classList.add('show');document.body.style.overflow='hidden'}}
+  function closeAll(){document.querySelectorAll('.pop.show').forEach(function(p){p.classList.remove('show')});document.body.style.overflow=''}
+  function pick(v){if(!v)return;document.querySelectorAll('#af-prog input').forEach(function(c){if(c.value===v)c.checked=true})}
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-pick]');if(t)pick(t.getAttribute('data-pick'));
+    var d=e.target.closest('[data-today]');if(d){try{localStorage.setItem('hl-hide-'+d.getAttribute('data-today'),today)}catch(x){}closeAll();return}
+    if(e.target.closest('[data-close]')||e.target.classList.contains('pop'))closeAll();
+  });
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll()});
+  // after the seminar, popup 1 switches to the camp notice
+  var seminarEnd=new Date('2026-12-17T21:00:00+09:00');
+  if(new Date()>seminarEnd){
+    document.getElementById('pop1tag').textContent='EVENT · 겨울방학 하루 캠프';
+    document.getElementById('pop1t').innerHTML='1·2월 방학 토요일<br>하루 캠프 사전 신청';
+    document.getElementById('pop1sub').textContent='오전 10시~오후 5시, 마지막 30분은 부모님과 함께합니다.';
+    document.getElementById('pop1bd').innerHTML='<ul><li><b>시간</b>어린이 10:00~17:00 · 부모님 16:30~17:00</li><li><b>내용</b>잔소리 탈출 · 핑계 몬스터 · 교과서 씹어먹기 · 플래너 · 가능성 선언</li><li><b>안내</b>날짜·장소가 정해지면 신청하신 분께 먼저 연락</li></ul>';
+    var b=document.getElementById('pop1btn');b.setAttribute('data-pick','방학 하루 캠프');b.firstChild.textContent='캠프 사전 신청하기 ';
+  }
+  var shown1=false,shown2=false;
+  try{shown2=sessionStorage.getItem('hl-pop2')==='1'}catch(e){}
+  setTimeout(function(){if(!hidden('pop1')&&!document.querySelector('.pop.show')){open('pop1');shown1=true}},1500);
+  function exitPop(){
+    if(shown2||hidden('pop2')||document.querySelector('.pop.show'))return false;
+    shown2=true;try{sessionStorage.setItem('hl-pop2','1')}catch(e){}
+    open('pop2');return true;
+  }
+  // desktop: mouse leaves the top of the window
+  document.addEventListener('mouseout',function(e){if(!e.relatedTarget&&e.clientY<=0&&Date.now()-t0>4000)exitPop()});
+  var t0=Date.now();
+  // mobile: first back press opens event 2 once, the next back leaves
+  if(!shown2&&history.pushState){
+    var armed=false;
+    function arm(){if(armed)return;armed=true;history.pushState({hl:1},'',location.href)}
+    window.addEventListener('touchstart',arm,{once:true,passive:true});
+    window.addEventListener('scroll',arm,{once:true,passive:true});
+    window.addEventListener('popstate',function(){if(armed&&!shown2)exitPop()});
+  }
+  // form -> Google Forms
+  var f=document.getElementById('af'),box=document.getElementById('af-msgbox');
+  if(f)f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    if(f.website.value)return;
+    var g=function(n){var el=f.querySelector('[name="'+n+'"]:checked');return el?el.value:''};
+    var name=f.name.value.trim(),phone=f.phone.value.trim(),grade=f.grade.value,region=g('region');
+    var progs=[].slice.call(f.querySelectorAll('input[name=prog]:checked')).map(function(c){return c.value});
+    var err='';
+    if(!name)err='보호자 성함을 적어 주세요.';
+    else if(!/^0\d{1,2}-?\d{3,4}-?\d{4}$/.test(phone.replace(/\s/g,'')))err='연락처를 010-0000-0000 형식으로 적어 주세요.';
+    else if(!region)err='지역을 골라 주세요.';
+    else if(!grade)err='자녀 학년을 골라 주세요.';
+    else if(!progs.length)err='관심 프로그램을 하나 이상 골라 주세요.';
+    else if(!document.getElementById('ag1').checked)err='개인정보 수집·이용에 동의해 주셔야 상담 신청을 받을 수 있습니다.';
+    if(err){box.style.color='var(--accent)';box.textContent=err;return}
+    var p=new URLSearchParams();
+    p.append(E.name,name);p.append(E.phone,phone);p.append(E.region,region);p.append(E.grade,grade);
+    progs.forEach(function(v){p.append(E.prog,v)});
+    var mode=g('mode');if(mode)p.append(E.mode,mode);
+    var msg=f.msg.value.trim();if(msg)p.append(E.msg,msg);
+    p.append(E.ag1,'동의합니다');
+    p.append(E.ag2,document.getElementById('ag2').checked?'동의합니다':'동의하지 않습니다');
+    p.append(E.ag3,document.getElementById('ag3').checked?'동의합니다':'동의하지 않습니다');
+    var btn=f.querySelector('button[type=submit]');btn.disabled=true;box.style.color='var(--sub)';box.textContent='보내는 중입니다...';
+    fetch(FORM,{method:'POST',mode:'no-cors',body:p}).then(function(){
+      box.style.color='var(--navy)';box.textContent='접수되었습니다. 1~2일 안에 연락드리겠습니다. 감사합니다.';f.reset();
+    }).catch(function(){
+      box.style.color='var(--accent)';box.textContent='전송에 실패했습니다. 010-5444-0088로 연락 주시거나 잠시 후 다시 시도해 주세요.';
+    }).finally(function(){btn.disabled=false});
+  });
+})();
 </script>
 </body>
 </html>
