@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
-RSS_URL = "https://rss.blog.naver.com/diamond31.xml"
+RSS_URL = "https://rss.blog.naver.com/eduvia365.xml"
 OUT = Path(__file__).resolve().parent.parent / "data" / "posts.json"
 KEEP = 12
 
